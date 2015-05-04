@@ -1,6 +1,6 @@
 # 3. Problemas encontrados
 
-## 2.1. Numeración de los presupuestos
+## 3.1. Numeración de los presupuestos
 
 Los presupuestos deben tener un único número que debe generarse de forma automática ya que es una referencia que se debe utilizar por el cliente a la hora de realizar el pedido.
 
@@ -12,6 +12,6 @@ Para evitar eso he puesto la actulización del número del presupuesto en el mé
 
 Sin embargo no sé por qué motivo no consigo que funcione.
 
-## 2.2. Pdb no me funciona.
+## 3.2. Pdb no me funciona.
 
 No sé exactamente sí es por que el flujo de ejecución no pasa pero incluyo en el método write pdb.set_trace() y en ningún momento funciona el programa.
